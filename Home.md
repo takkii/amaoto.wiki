@@ -1,1 +1,1 @@
-Welcome to the amaoto [wiki](https://github.com/takkii/amaoto/wiki/README)!
+Welcome to the amaoto [wiki](https://github.com/takkii/amaoto/wiki/README) !
