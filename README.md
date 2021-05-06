@@ -64,3 +64,11 @@ alias amaoto="jruby -S amaoto"
 alias amadare="jruby -S amadare"
 alias raindrop="jruby -S raindrop"
 ```
+
+### word search (Akisui project)
+
+```markdown
+cd amaoto
+
+> java -jar Akisui.jar
+```
